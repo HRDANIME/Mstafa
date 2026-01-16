@@ -1,0 +1,106 @@
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mstafa - Links</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #4c68d7 0%, #a24bcf 50%, #ee3a52 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .snapchat-bg { background-color: #fffc00; color: #000000; }
+        .instagram-bg { background-image: linear-gradient(to right, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); }
+        .facebook-bg { background-color: #1877f2; }
+
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .content-container {
+            animation: fadeInScale 0.7s ease-out forwards;
+        }
+    </style>
+</head>
+
+<body class="p-4">
+
+    <div class="content-container w-full max-w-md mx-auto text-center py-8">
+
+        <div class="mx-auto rounded-full overflow-hidden w-32 h-32 mb-4 ring-4 ring-white ring-offset-8 ring-offset-transparent shadow-lg">
+            <img src="https://pixvid.org/images/2026/01/16/C5ETV.jpg" alt="Profile Picture of Mstafa" class="w-full h-full object-cover">
+        </div>
+
+        <h1 class="text-4xl font-extrabold text-white mb-10 text-shadow-md">Mstafa</h1>
+
+        <div class="space-y-5">
+
+            <!-- Phone -->
+            <a href="tel:+9647503944375" target="_blank"
+               style="display:flex;align-items:center;justify-content:center;gap:12px;
+                      padding:16px;border-radius:9999px;
+                      background:#4CAF50;color:white;
+                      font-size:1.125rem;font-weight:700;
+                      box-shadow:0 10px 25px rgba(0,0,0,0.25);">
+
+                <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                    <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.27
+                    11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1
+                    A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1
+                    11.36 11.36 0 00.57 3.58 1 1 0 01-.27 1.11l-2.18 2.1z"/>
+                </svg>
+
+                +9647503944375
+            </a>
+
+            <!-- Snapchat -->
+            <a href="https://www.snapchat.com/add/mstafagarde2278?share_id=R64xIkvs6JY&locale=en-US" target="_blank"
+               class="snapchat-bg flex items-center justify-center p-4 rounded-full text-lg font-bold shadow-xl transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl">
+                <i class="fab fa-snapchat-ghost mr-3 text-xl"></i>
+                Snapchat Profile Link
+            </a>
+
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/@mstafa025?_r=1&_t=ZS-937hypmJ4IX" target="_blank"
+               class="flex items-center justify-center p-4 rounded-full text-lg font-bold text-white shadow-xl transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl"
+               style="background:#000;">
+                <i class="fab fa-tiktok mr-3 text-xl"></i>
+                TikTok Profile Link
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/mustafa_shwan__?igsh=a3I5ZHlqZjM4Mm5z" target="_blank"
+               class="instagram-bg flex items-center justify-center p-4 rounded-full text-lg font-bold text-white shadow-xl transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl">
+                <i class="fab fa-instagram mr-3 text-xl"></i>
+                Instagram Profile Link
+            </a>
+
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/share/1DQNV23nFb/" target="_blank"
+               class="facebook-bg flex items-center justify-center p-4 rounded-full text-lg font-bold text-white shadow-xl transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl">
+                <i class="fab fa-facebook-f mr-3 text-xl"></i>
+                Facebook Profile Link
+            </a>
+
+        </div>
+    </div>
+
+</body>
+</html>
